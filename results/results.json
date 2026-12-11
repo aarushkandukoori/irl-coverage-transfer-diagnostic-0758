@@ -1,0 +1,14 @@
+{
+  "cov_tau_min": 0.2379,
+  "cov_tau_max": 0.5714,
+  "rmse_tau_min": 0.2615,
+  "rmse_tau_max": 1.1518,
+  "tau_best_rmse": 0.1125,
+  "off_tau_min": 0.3714,
+  "off_tau_max": 0.0559,
+  "fixed_tau": 0.1,
+  "cov_own_N32": 0.32,
+  "cov_union_N32": 1.0,
+  "off_own_N32": 0.369,
+  "off_union_N32": 0.0
+}
